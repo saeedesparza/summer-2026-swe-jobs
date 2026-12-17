@@ -1,6 +1,6 @@
 # Summer 2026 CS Internships
 
-> 🤖 Auto-updated every hour via GitHub Actions &nbsp;|&nbsp; Last updated: **December 17, 2026 02:01 UTC**  
+> 🤖 Auto-updated every hour via GitHub Actions &nbsp;|&nbsp; Last updated: **December 17, 2026 08:05 UTC**  
 > **136** positions found · Scraped from Greenhouse, Lever & Ashby  
 > 🆕 = added in the most recent hourly run
 
@@ -8,7 +8,7 @@
 
 | Company | Role | Location | Date Posted |
 | ------- | ---- | -------- | :---------: |
-| **Instacart** 🆕 | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | — | Dec 16 |
+| **Instacart** | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | — | Dec 16 |
 | **Stripe** | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745) | — | Dec 15 |
 | **Stripe** | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805) | — | Dec 15 |
 | **Airbnb** | [Sales Development Intern, Services, Spain](https://careers.airbnb.com/positions/8372424?gh_jid=8372424) | — | Dec 01 |
